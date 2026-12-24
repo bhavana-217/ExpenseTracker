@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "date": "2026-12-24",
+        "category": "food",
+        "description": "lunch",
+        "amount": 300.0
+    },
+    {
+        "id": 2,
+        "date": "2026-12-24",
+        "category": "travel",
+        "description": "bus fare",
+        "amount": 60.0
+    },
+    {
+        "id": 3,
+        "date": "2026-12-24",
+        "category": "games",
+        "description": "kabaddi",
+        "amount": 180.0
+    }
+]
